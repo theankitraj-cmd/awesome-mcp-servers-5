@@ -524,6 +524,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[Trello](https://github.com/m0xai/trello-mcp-server)** - Trello integration for working with boards, lists in boards and cards in lists.
 - **[Trello MCP](https://github.com/kocakli/Trello-Desktop-MCP)** - Trello Desktop MCP server that enables Claude Desktop to interact with Trello boards, cards, lists, and team members through natural language commands.
 - **[Terragrunt-Docs](https://github.com/Excoriate/mcp-terragrunt-docs)** - Terragrunt documentation always up to date.
+- **[The Network Tools](https://github.com/theankitraj-cmd/thenetworktools-mcp)** - Live RFC 8484 DNS, TLS/SSL certificates, ICANN RDAP WHOIS, HTTP security headers, SPF/DMARC alignment, and DNSBL reputation diagnostics ([Hosted Streamable HTTP & Docs](https://thenetworktools.com/docs/mcp)).
 - **[Trino MCP Server](https://github.com/tuannvm/mcp-trino)** - A Go implementation of a Model Context Protocol (MCP) server for Trino, enabling LLM models to query distributed SQL databases through standardized tools.
 - **[Unified Diff MCP Server](https://github.com/gorosun/unified-diff-mcp)** - Beautiful HTML and PNG diff visualization using diff2html, designed for filesystem edit_file dry-run output with high-performance Bun runtime.
 - **[Unity3d Game Engine](https://github.com/CoderGamester/mcp-unity)** - MCP Server to control and interact with Unity3d Game Engine for game development
